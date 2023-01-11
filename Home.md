@@ -14,5 +14,5 @@ In here, you will find all needed information to build an automated Busch Feldba
 * 10x clamps / connectors
 * (opt) 1x Arduino Uno blank shield
 # Circut
-
+![circut image](https://github.com/YannikG/tsbe-iot-project/blob/master/images/circut.jpg?raw=true)
 
